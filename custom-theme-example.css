@@ -1,0 +1,187 @@
+/*
+Example of how to customize the Dodo Code theme
+You could create alternative themes by overriding the CSS variables or adding new styles
+*/
+
+/* Dark Theme Example */
+:root {
+    --primary-color: #0f172a;
+    --secondary-color: #1e293b;
+    --accent-color: #3b82f6;
+    --text-color: #e2e8f0;
+    --background-color: #020617;
+    --sidebar-background: #1e293b;
+    --editor-background: #0f172a;
+    --border-color: #334155;
+}
+
+/* Apply dark theme */
+.dark-theme .sidebar {
+    background-color: var(--sidebar-background);
+}
+
+.dark-theme .element {
+    background-color: var(--secondary-color);
+    color: var(--text-color);
+}
+
+.dark-theme .element:hover {
+    background-color: var(--accent-color);
+}
+
+.dark-theme .tab-btn {
+    color: var(--text-color);
+}
+
+.dark-theme .tab-btn.active {
+    background-color: var(--accent-color);
+    color: white;
+}
+
+.dark-theme .toolbar {
+    background-color: var(--editor-background);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.dark-theme .toolbar button {
+    background-color: var(--editor-background);
+    color: var(--text-color);
+    border-color: var(--border-color);
+}
+
+.dark-theme .toolbar button:hover {
+    background-color: var(--secondary-color);
+}
+
+.dark-theme .chat-messages {
+    background-color: var(--secondary-color);
+}
+
+.dark-theme .message.ai-message {
+    background-color: rgba(59, 130, 246, 0.2);
+    border-left-color: var(--accent-color);
+}
+
+.dark-theme .message.user-message {
+    background-color: rgba(30, 58, 138, 0.2);
+    border-left-color: #2563eb;
+}
+
+.dark-theme .chat-input {
+    background-color: var(--secondary-color);
+    border-top: 1px solid var(--border-color);
+}
+
+.dark-theme .chat-input input {
+    background-color: var(--editor-background);
+    color: var(--text-color);
+}
+
+.dark-theme .chat-input button {
+    background-color: var(--accent-color);
+    color: white;
+}
+
+.dark-theme .settings-section label {
+    color: var(--text-color);
+}
+
+.dark-theme .settings-section input,
+.dark-theme .settings-section select {
+    background-color: var(--editor-background);
+    color: var(--text-color);
+    border: 1px solid var(--border-color);
+}
+
+/* Coral Theme Example */
+.coral-theme .sidebar {
+    background-color: #8B0000;
+}
+
+.coral-theme .element {
+    background-color: #B22222;
+}
+
+.coral-theme .element:hover {
+    background-color: #DC143C;
+}
+
+.coral-theme .tab-btn.active {
+    background-color: #FF4500;
+}
+
+.coral-theme .toolbar {
+    background-color: #FFE4E1;
+}
+
+.coral-theme .chat-messages {
+    background-color: #FFE4E1;
+}
+
+.coral-theme .message.ai-message {
+    background-color: #FFB6C1;
+}
+
+.coral-theme .message.user-message {
+    background-color: #FF69B4;
+}
+
+/* Ocean Theme Example */
+.ocean-theme .sidebar {
+    background-color: #006994;
+}
+
+.ocean-theme .element {
+    background-color: #008B8B;
+}
+
+.ocean-theme .element:hover {
+    background-color: #00CED1;
+}
+
+.ocean-theme .tab-btn.active {
+    background-color: #00CED1;
+}
+
+.ocean-theme .toolbar {
+    background-color: #F0FFFF;
+}
+
+.ocean-theme .chat-messages {
+    background-color: #F0FFFF;
+}
+
+.ocean-theme .message.ai-message {
+    background-color: #AFEEEE;
+}
+
+.ocean-theme .message.user-message {
+    background-color: #7FFFD4;
+}
+
+/* To apply a theme, you would add the class to the body element:
+   document.body.classList.add('dark-theme');
+   document.body.classList.add('coral-theme');
+   document.body.classList.add('ocean-theme');
+*/
+
+/* Custom Element Styles */
+.custom-element-examples .canvas-element {
+    border: 2px dashed #6366f1;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+.custom-element-examples .canvas-element.selected {
+    border: 2px solid #6366f1;
+    box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.25);
+}
+
+/* Animation Examples */
+@element-pulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+}
+
+.canvas-element:hover {
+    animation: element-pulse 1.5s ease-in-out infinite;
+}
