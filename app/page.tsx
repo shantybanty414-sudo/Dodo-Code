@@ -1,3 +1,6 @@
+
+
+"use client";
 import { Sidebar } from '@/components/sidebar';
 import { TopBar } from '@/components/top-bar';
 import { Canvas } from '@/components/canvas';
