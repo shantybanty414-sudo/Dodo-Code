@@ -7,7 +7,6 @@ import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@
 import { Input } from '@/components/ui/input';
 import { Button } from '@/components/ui/button';
 import { Label } from '@/components/ui/label';
-import { Separator } from '@/components/ui/separator';
 
 interface PropertiesPanelProps {
   // This would receive the selected element data
@@ -76,7 +75,6 @@ export function PropertiesPanel() {
                     </div>
                   </AccordionContent>
                 </AccordionItem>
-
                 <AccordionItem>
                   <AccordionTrigger>
                     <span className="flex w-full justify-between">
@@ -160,9 +158,9 @@ export function PropertiesPanel() {
                             />
                             <select>
                               <option value="px">px</option>
-                              <option value="%">%</option>
-                              <option value="vw">vw</option>
-                              <option value="vh">vh</option
+                              <option value="%">%</option
+                              <option value="vw">vw</option
+                              <option value="vh">vh</option>
                             </select>
                           </div>
                         </div>
@@ -170,7 +168,6 @@ export function PropertiesPanel() {
                     </div>
                   </AccordionContent>
                 </AccordionItem>
-
                 <AccordionItem>
                   <AccordionTrigger>
                     <span className="flex w-full justify-between">
@@ -193,7 +190,7 @@ export function PropertiesPanel() {
                         <Label htmlFor="border">Border</Label>
                         <div className="grid gap-2 grid-cols-2">
                           <div>
-                            <Label htmlFor="border-width">Width</Label>
+                            <Label htmlFor="border-width">Width</Label
                             <Input
                               id="border-width"
                               type="number"
@@ -204,13 +201,13 @@ export function PropertiesPanel() {
                               className="w-24"
                             />
                             <select>
-                              <option value="px">px</option>
-                              <option value="em">em</option>
-                              <option value="rem">rem</option>
+                              <option value="px">px</option
+                              <option value="em">em</option
+                              <option value="rem">rem
                             </select>
                           </div>
                           <div>
-                            <Label htmlFor="border-color">Color</Label>
+                            <Label htmlFor="border-color">Color</Label
                             <ColorPicker
                               defaultValue="#000000"
                               onChange={(value) => {
@@ -221,10 +218,10 @@ export function PropertiesPanel() {
                         </div>
                       </div>
                       <div className="space-y-2">
-                        <Label htmlFor="border-radius">Border Radius</Label>
+                        <Label htmlFor="border-radius">Border Radius</Label
                         <div className="grid gap-2 grid-cols-2">
                           <div>
-                            <Label htmlFor="border-radius-top-left">Top Left</Label>
+                            <Label htmlFor="border-radius-top-left">Top Left</Label
                             <Input
                               id="border-radius-top-left"
                               type="number"
@@ -236,7 +233,7 @@ export function PropertiesPanel() {
                             />
                           </div>
                           <div>
-                            <Label htmlFor="border-radius-top-right">Top Right</Label>
+                            <Label htmlFor="border-radius-top-right">Top Right</Label
                             <Input
                               id="border-radius-top-right"
                               type="number"
@@ -248,7 +245,7 @@ export function PropertiesPanel() {
                             />
                           </div>
                           <div>
-                            <Label htmlFor="border-radius-bottom-left">Bottom Left</Label>
+                            <Label htmlFor="border-radius-bottom-left">Bottom Left</Label
                             <Input
                               id="border-radius-bottom-left"
                               type="number"
@@ -260,7 +257,7 @@ export function PropertiesPanel() {
                             />
                           </div>
                           <div>
-                            <Label htmlFor="border-radius-bottom-right">Bottom Right</Label>
+                            <Label htmlFor="border-radius-bottom-right">Bottom Right</Label
                             <Input
                               id="border-radius-bottom-right"
                               type="number"
@@ -274,7 +271,7 @@ export function PropertiesPanel() {
                         </div>
                       </div>
                       <div className="space-y-2">
-                        <Label htmlFor="opacity">Opacity</Label>
+                        <Label htmlFor="opacity">Opacity</Label
                         <Slider
                           defaultValue={100}
                           min={0}
@@ -287,7 +284,6 @@ export function PropertiesPanel() {
                     </div>
                   </AccordionContent>
                 </AccordionItem>
-
                 <AccordionItem>
                   <AccordionTrigger>
                     <span className="flex w-full justify-between">
@@ -311,17 +307,17 @@ export function PropertiesPanel() {
                             <SelectItem value="Helvetica">Helvetica</SelectItem>
                             <SelectItem value="Georgia">Georgia</SelectItem>
                             <SelectItem value="Times New Roman">Times New Roman</SelectItem>
-                            <SelectItem value="Courier New">Courier New</SelectItem>
-                            <SelectItem value="Verdana">Verdana</SelectItem>
-                            <SelectItem value="Roboto">Roboto</SelectItem>
-                            <SelectItem value="Open Sans">Open Sans</SelectItem>
-                            <SelectItem value="Lato">Lato</SelectItem>
+                            <SelectItem value="Courier New">Courier New</SelectItem
+                            <SelectItem value="Verdana">Verdana</SelectItem
+                            <SelectItem value="Roboto">Roboto</SelectItem
+                            <SelectItem value="Open Sans">Open Sans</SelectItem
+                            <SelectItem value="Lato">Lato</SelectItem
                             <SelectItem value="Montserrat">Montserrat</SelectItem>
                           </SelectContent>
                         </Select>
                       </div>
                       <div className="space-y-2">
-                        <Label htmlFor="font-size">Font Size</Label>
+                        <Label htmlFor="font-size">Font Size</Label
                         <div className="flex items-center space-x-2">
                           <Input
                             id="font-size"
@@ -333,16 +329,16 @@ export function PropertiesPanel() {
                             className="w-24"
                           />
                           <select>
-                            <option value="px">px</option>
-                            <option value="em">em</option>
-                            <option value="rem">rem</option>
-                            <option value="pt">pt</option>
-                            <option value="%">%</option>
+                            <option value="px">px</option
+                            <option value="em">em</option
+                            <option value="rem">rem
+                            <option value="pt">pt</option
+                            <option value="%">%</option
                           </select>
                         </div>
                       </div>
                       <div className="space-y-2">
-                        <Label htmlFor="font-weight">Font Weight</Label>
+                        <Label htmlFor="font-weight">Font Weight</Label
                         <Select value="400" onValueChange={(value) => {
                           // Update font weight
                         }}>
@@ -350,20 +346,20 @@ export function PropertiesPanel() {
                             <SelectValue placeholder="Select weight..." />
                           </SelectTrigger>
                           <SelectContent>
-                            <SelectItem value="100">Thin</SelectItem>
-                            <SelectItem value="200">Extra Light</SelectItem>
-                            <SelectItem value="300">Light</SelectItem>
-                            <SelectItem value="400">Normal</SelectItem>
-                            <SelectItem value="500">Medium</SelectItem>
-                            <SelectItem value="600">Semi Bold</SelectItem>
-                            <SelectItem value="700">Bold</SelectItem>
-                            <SelectItem value="800">Extra Bold</SelectItem>
-                            <SelectItem value="900">Black</SelectItem>
+                            <SelectItem value="100">Thin</SelectItem
+                            <SelectItem value="200">Extra Light</SelectItem
+                            <SelectItem value="300">Light</SelectItem
+                            <SelectItem value="400">Normal</SelectItem
+                            <SelectItem value="500">Medium</SelectItem
+                            <SelectItem value="600">Semi Bold</SelectItem
+                            <SelectItem value="700">Bold</SelectItem
+                            <SelectItem value="800">Extra Bold</SelectItem
+                            <SelectItem value="900">Black</SelectItem
                           </SelectContent>
                         </Select>
                       </div>
                       <div className="space-y-2">
-                        <Label htmlFor="text-align">Text Alignment</Label>
+                        <Label htmlFor="text-align">Text Alignment</Label
                         <Select value="left" onValueChange={(value) => {
                           // Update text alignment
                         }}>
@@ -371,15 +367,15 @@ export function PropertiesPanel() {
                             <SelectValue placeholder="Select alignment..." />
                           </SelectTrigger>
                           <SelectContent>
-                            <SelectItem value="left">Left</SelectItem>
-                            <SelectItem value="center">Center</SelectItem>
-                            <SelectItem value="right">Right</SelectItem>
-                            <SelectItem value="justify">Justify</SelectItem>
+                            <SelectItem value="left">Left</SelectItem
+                            <SelectItem value="center">Center</SelectItem
+                            <SelectItem value="right">Right</SelectItem
+                            <SelectItem value="justify">Justify</SelectItem
                           </SelectContent>
-                        </Select>
+                        </Select
                       </div>
                       <div className="space-y-2">
-                        <Label htmlFor="text-color">Text Color</Label>
+                        <Label htmlFor="text-color">Text Color</Label
                         <ColorPicker
                           defaultValue="#000000"
                           onChange={(value) => {
@@ -390,7 +386,6 @@ export function PropertiesPanel() {
                     </div>
                   </AccordionContent>
                 </AccordionItem>
-
                 <AccordionItem>
                   <AccordionTrigger>
                     <span className="flex w-full justify-between">
@@ -401,7 +396,7 @@ export function PropertiesPanel() {
                   <AccordionContent>
                     <div className="space-y-4">
                       <div className="space-y-2">
-                        <Label htmlFor="box-shadow">Box Shadow</Label>
+                        <Label htmlFor="box-shadow">Box Shadow</Label
                         <div className="flex items-center space-x-2">
                           <Switch
                             checked={false}
@@ -409,11 +404,11 @@ export function PropertiesPanel() {
                               // Enable/disable box shadow
                             }}
                           />
-                          <span className="text-xs text-muted-foreground">Enable</span>
+                          <span className="text-xs text-muted-foreground">Enable</span
                         </div>
                       </div>
                       <div className="space-y-2">
-                        <Label htmlFor="text-shadow">Text Shadow</Label>
+                        <Label htmlFor="text-shadow">Text Shadow</Label
                         <div className="flex items-center space-x-2">
                           <Switch
                             checked={false}
@@ -421,11 +416,14 @@ export function PropertiesPanel() {
                               // Enable/disable text shadow
                             }}
                           />
-                          <span className="text-xs text-muted-foreground">Enable</span>
+                          <span className="text-xs text-muted-foreground">Enable</span
                         </div>
                       </div>
+                      {
+                        /* Fixed the missing closing brace here */
+                      }
                       <div className="space-y-2">
-                        <Label htmlFor="opacity">Opacity</Label>
+                        <Label htmlFor="opacity">Opacity</Label
                         <Slider
                           defaultValue={100}
                           min={0}

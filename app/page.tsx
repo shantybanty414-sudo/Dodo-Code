@@ -1,17 +1,11 @@
-
-
-"use client";
 import { Sidebar } from '@/components/sidebar';
 import { TopBar } from '@/components/top-bar';
 import { Canvas } from '@/components/canvas';
 import { PropertiesPanel } from '@/components/properties-panel';
 import { AIAssistantPanel } from '@/components/ai-assistant-panel';
-import { Modal } from '@/components/ui/modal';
 import { useState } from 'react';
 
 export default function Home() {
-  const [isSettingsOpen, setIsSettingsOpen] = useState(false);
-
   return (
     <div className="flex h-screen bg-background text-foreground">
       {/* Sidebar */}
@@ -41,12 +35,8 @@ export default function Home() {
         <AIAssistantPanel />
       </aside>
 
-      {/* Settings Modal */}
-      <Modal
-        open={isSettingsOpen}
-        onOpenChange={setIsSettingsOpen}
-        className="w-full max-w-md"
-      >
+      {/* Settings */}
+      <div className="w-full max-w-md ml-auto p-4">
         <div className="space-y-4">
           <h2 className="text-lg font-medium">Project Settings</h2>
           <div className="space-y-2">
@@ -61,20 +51,18 @@ export default function Home() {
           </div>
           <div className="flex justify-end space-x-2">
             <button
-              onClick={() => setIsSettingsOpen(false)}
               className="rounded-md border border-input bg-background px-3 py-2 text-sm font-medium"
             >
               Cancel
             </button>
             <button
-              onClick={() => setIsSettingsOpen(false)}
               className="rounded-md border border-primary bg-primary px-3 py-2 text-sm font-medium text-primary-foreground"
             >
               Save
             </button>
           </div>
         </div>
-      </Modal>
+      </div>
     </div>
   );
 }

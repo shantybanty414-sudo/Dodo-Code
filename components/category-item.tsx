@@ -1,3 +1,5 @@
+'use client';
+
 import { useState } from 'react';
 import type { Draggable } from '@dnd-kit/core';
 import type { DndContext } from '@dnd-kit/core';
